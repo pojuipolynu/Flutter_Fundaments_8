@@ -2,6 +2,38 @@ import 'package:bluesky/data/post_model.dart';
 
 final List<PostModel> mockPublication = [
   PostModel(
+    username: "Henry",
+    handle: "@henryofskalitz.bsky.social",
+    content:
+    "Unrelated to any other posts... But mhm actually ☝️🤓 depending on the country rabbits could be considered a small game and actully be allowed be hunted by peasants (they have a talent in multiplying so...)",
+    time: "10m",
+    userImageUrl:
+    "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2025/02/kingdomcomedeliverance2henrymeme-1.jpg",
+    postEngagmentCounter: ["0", "0", "0"],
+    postID: "1e",
+  ),
+  PostModel(
+    username: "Someuser",
+    handle: "@someuser.bsky.social",
+    content: "Kinda wild that you will be hanged for poaching. God forbid you try to feed your family by bagging a one flimsy rabbit....",
+    time: "9m",
+    userImageUrl:
+    "https://preview.redd.it/kcd2-my-pebbles-is-bald-v0-mbi502oj2aoe1.jpg?width=640&crop=smart&auto=webp&s=b01e231230b8ddd95685a4bdffd96221bf068f9c",
+    postEngagmentCounter: ["0", "3", "7"],
+    postID: "1f",
+  ),
+  PostModel(
+    username: "Henry",
+    handle: "@henryofskalitz.bsky.social",
+    content:
+    "I would kinda hate to be an executioner...Like what do you mean I get ptsd from executing people and on top of that I can`t live in town?? And everyone fears me?? Bro, there is literal inquisition going around, but I am a bad guy for ridding people from serial killer apparently",
+    time: "10m",
+    userImageUrl:
+    "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2025/02/kingdomcomedeliverance2henrymeme-1.jpg",
+    postEngagmentCounter: ["0", "0", "0"],
+    postID: "1e",
+  ),
+  PostModel(
     username: "Vaquelin Brabant",
     handle: "@brabant.bsky.social",
     content:
